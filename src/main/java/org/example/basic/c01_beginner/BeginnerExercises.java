@@ -6,7 +6,7 @@ public class BeginnerExercises {
     }
 
     public static void demo() {
-        String product = "Laptop";
+        var product = "Laptop";
         int quantity = 3;
         double unitPrice = 2499.90;
         double total = quantity * unitPrice;
